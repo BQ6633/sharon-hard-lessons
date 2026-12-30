@@ -9,3 +9,9 @@ Battle-tested guardrails from real agent failures. Copy-paste SKILL.md — no co
 4. No fake completion: installs, deploys, posts and queries need real results; if not done, say not done.
 
 Reliability beats cleverness. MIT.
+
+## Get the full set
+
+Hard Lessons Core (free) and Hard Lessons Pro (12 guardrails) are listed on Agensi: https://www.agensi.io/r/RUNHAILU
+
+The four rules in this repo stay free and MIT, forever. The Pro set adds deliverable verification, quantitative recomputation, channel verification before posting, and five more field-tested guardrails.
