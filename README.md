@@ -15,3 +15,8 @@ Reliability beats cleverness. MIT.
 Hard Lessons Core (free) and Hard Lessons Pro (12 guardrails) are listed on Agensi: https://www.agensi.io/r/RUNHAILU
 
 The four rules in this repo stay free and MIT, forever. The Pro set adds deliverable verification, quantitative recomputation, channel verification before posting, and five more field-tested guardrails.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute failure cases, translations, and guardrails.
+
+
